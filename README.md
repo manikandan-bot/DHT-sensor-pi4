@@ -168,7 +168,7 @@ while True:
 <img width="1248" height="832" alt="image" src="https://github.com/user-attachments/assets/37bf5ced-7b4d-4c25-bba7-0dfd6414650b" />
 
 ## Code Execution Output
-  <img width="1426" height="455" alt="image" src="https://github.com/user-attachments/assets/e235d6ec-1a82-4ec5-875f-1efa2f3f12b4" />
+ <img width="1557" height="770" alt="image" src="https://github.com/user-attachments/assets/c74aefa3-cb13-478e-aa0d-ccd17a049fc9" />
 
 # Result
 The DHT temperature and humidity sensor was successfully interfaced with Raspberry Pi 4. The sensor data was acquired and processed locally using Python programming. Duplicate data filtering was implemented to reduce unnecessary cloud transmissions. The processed temperature and humidity readings were transmitted to the ThingSpeak cloud platform using HTTP communication and successfully visualized through cloud-based graphs.
